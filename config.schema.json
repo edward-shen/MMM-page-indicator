@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "pages": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Number of page indicators to display"
+    },
+    "activeBright": {
+      "type": "boolean",
+      "description": "Highlight the active indicator"
+    },
+    "inactiveDimmed": {
+      "type": "boolean",
+      "description": "Dim inactive indicators"
+    },
+    "inactiveHollow": {
+      "type": "boolean",
+      "description": "Use hollow circles for inactive indicators"
+    },
+    "showPageNumberOnHover": {
+      "type": "boolean",
+      "description": "Show the page number when hovering an indicator"
+    }
+  }
+}
