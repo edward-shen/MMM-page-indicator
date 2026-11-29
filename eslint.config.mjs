@@ -8,16 +8,11 @@ import markdown from '@eslint/markdown'
 import stylistic from '@stylistic/eslint-plugin'
 
 export default defineConfig([
-  { files: ['**/*.css'],
-    plugins: { css },
-    language: 'css/css',
-    extends: ['css/recommended'],
-    rules: {
-      'css/no-important': 'off',
-    },
-  },
+  { files: ['**/*.css'], plugins: { css }, language: 'css/css', extends: ['css/recommended'], rules: {
+    'css/no-important': 'off',
+  }},
   {
-    files: ['**/*.js'],
+    files: ['**/*.js', '**/*.mjs'],
     languageOptions: {
       ecmaVersion: 'latest',
       globals: {
@@ -27,27 +22,9 @@ export default defineConfig([
         MM: 'readonly',
         Module: 'readonly',
       },
-    },
-    plugins: { js },
-    extends: [importX.recommended, 'js/recommended', stylistic.configs.recommended],
-    rules: {
-      '@stylistic/semi': ['error', 'always'],
-    },
-  },
-  {
-    files: ['**/*.mjs'],
-    languageOptions: {
-      ecmaVersion: 'latest',
-      globals: {
-        ...globals.node,
-      },
       sourceType: 'module',
     },
-    plugins: { js, stylistic },
-    extends: [importX.recommended, 'js/recommended', 'stylistic/recommended'],
-    rules: {
-      '@stylistic/object-property-newline': ['error', { allowAllPropertiesOnSameLine: true }],
-    },
+    extends: [importX.recommended, js.configs.recommended, stylistic.configs.recommended],
   },
   { files: ['**/*.json'], ignores: ['package-lock.json'], plugins: { json }, extends: ['json/recommended'], language: 'json/json' },
   { files: ['**/*.md'], plugins: { markdown }, extends: ['markdown/recommended'], language: 'markdown/gfm' },
