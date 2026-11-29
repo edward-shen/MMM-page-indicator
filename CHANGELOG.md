@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.3.10](https://github.com/edward-shen/MMM-page-indicator/compare/v0.3.9...v0.3.10) (2026-11-29)
+
+### Added
+
+* **config:** add module config schema ([56523f4](https://github.com/edward-shen/MMM-page-indicator/commit/56523f4ae126c6a5e2aceec3cbfc6663b530025f))
+
+### Chores
+
+* simplify linter config ([75d07d3](https://github.com/edward-shen/MMM-page-indicator/commit/75d07d3e9939372827854acf19eada91a731e4d9))
+* update devDependencies ([b344a3b](https://github.com/edward-shen/MMM-page-indicator/commit/b344a3b7744e14d0b23c1641f3c01d94a6e6735f))
+
+### Code Refactoring
+
+* apply new linter rules ([7b39737](https://github.com/edward-shen/MMM-page-indicator/commit/7b39737f796af6ba175638891ef62aedb77c2e59))
+
 ## [0.3.9](https://github.com/edward-shen/MMM-page-indicator/compare/v0.3.8...v0.3.9) (2026-10-16)
 
 ### Added
